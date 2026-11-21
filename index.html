@@ -1148,15 +1148,15 @@
           <div class="form-grid">
             <div class="field">
               <label for="fCompany">Company *</label>
-              <input class="input" id="fCompany" type="text" placeholder="e.g. Northwind Traders" autocomplete="organization" />
+              <input class="input" id="fCompany" type="text" placeholder="e.g. Northwind Traders" autocomplete="organization" maxlength="200" />
             </div>
             <div class="field">
               <label for="fRole">Role *</label>
-              <input class="input" id="fRole" type="text" placeholder="e.g. Support Specialist" />
+              <input class="input" id="fRole" type="text" placeholder="e.g. Support Specialist" maxlength="200" />
             </div>
             <div class="field">
               <label for="fLocation">Location</label>
-              <input class="input" id="fLocation" type="text" placeholder="City, ST or Remote" />
+              <input class="input" id="fLocation" type="text" placeholder="City, ST or Remote" maxlength="200" />
             </div>
             <div class="field">
               <label for="fType">Work type</label>
@@ -1181,19 +1181,19 @@
             </div>
             <div class="field">
               <label for="fPay">Pay range</label>
-              <input class="input" id="fPay" type="text" placeholder="e.g. $20–$28/hr" />
+              <input class="input" id="fPay" type="text" placeholder="e.g. $20–$28/hr" maxlength="100" />
             </div>
             <div class="field">
               <label for="fReq">Requisition / job ID</label>
-              <input class="input" id="fReq" type="text" placeholder="Optional" />
+              <input class="input" id="fReq" type="text" placeholder="Optional" maxlength="100" />
             </div>
             <div class="field">
               <label for="fUrl">Posting link</label>
-              <input class="input" id="fUrl" type="url" placeholder="https://…" />
+              <input class="input" id="fUrl" type="url" placeholder="https://…" maxlength="1000" />
             </div>
             <div class="field full">
               <label for="fNotes">Notes</label>
-              <textarea class="input" id="fNotes" placeholder="Anything worth remembering — who you talked to, what you sent, what happens next."></textarea>
+              <textarea class="input" id="fNotes" placeholder="Anything worth remembering — who you talked to, what you sent, what happens next." maxlength="5000"></textarea>
             </div>
           </div>
           <div class="sheet-actions">
